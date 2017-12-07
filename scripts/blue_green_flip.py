@@ -8,6 +8,8 @@
 
 from __future__ import print_function
 
+import utils.transport
+import utils.session
 import json
 import boto3
 import sys
